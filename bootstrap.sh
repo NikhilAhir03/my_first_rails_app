@@ -5,7 +5,7 @@
 set -euo pipefail
 
 gem install rails --no-document
-rails new /tmp/gen/my_first_rails_app --skip-bundle --skip-docker --skip-kamal --skip-thruster --skip-ci
+(cd /tmp && rails new gen/my_first_rails_app --skip-bundle --skip-docker --skip-kamal --skip-thruster --skip-ci)
 cp /tmp/gen/my_first_rails_app/.gitignore /tmp/gen/my_first_rails_app/.gitattributes ./
 bundle install
 
